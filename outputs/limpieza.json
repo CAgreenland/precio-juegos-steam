@@ -1,0 +1,36 @@
+{
+  "pasos": [
+    {
+      "paso": "Datos originales",
+      "filas": 26688,
+      "eliminadas": 0
+    },
+    {
+      "paso": "Quitar filas sin título",
+      "filas": 26685,
+      "eliminadas": 3
+    },
+    {
+      "paso": "Quitar duplicados (título + desarrollador)",
+      "filas": 26644,
+      "eliminadas": 41
+    }
+  ],
+  "faltantes_originales": {
+    "number": 0,
+    "game": 3,
+    "release_date": 0,
+    "price": 3095,
+    "owners": 0,
+    "developer": 152,
+    "publisher": 120,
+    "average_playtime": 9,
+    "median_playtime": 12,
+    "metascore": 23838
+  },
+  "filas_con_espacio_duro": 26688,
+  "fechas_con_otro_formato": 42,
+  "fechas_sin_resolver": 0,
+  "con_precio": 23551,
+  "sin_precio": 3093
+}
